@@ -1,0 +1,17 @@
+Electricity production is energy production in which various forms of primary energy are converted into electricity.
+
+Most of the electricity used by humanity is produced in power plants by converting mechanical energy into electricity using a generator. Mechanical energy can be obtained directly from nature, such as in hydropower and wind power, or through heat engines using heat‑producing processes such as nuclear power, combustion of fuels, or geothermal energy.
+
+Electricity generated in power plants is transmitted to consumers through the electrical grid.
+
+Small amounts of electricity can also be produced without generators using nuclear batteries, chemical batteries, solar cells, and fuel cells. However, these production methods are usually outside the public power grid.
+
+A power plant can also produce both electricity and heat energy for heating. This is called combined heat and power (CHP) production.
+
+Electricity production must always match consumption very precisely. Large power systems maintain stability by balancing base load power, adjustable power, and reserve power in case of failures or sudden demand changes.
+
+In Finland, electricity production in 2008 was 87,247 GWh (16,339 kWh per inhabitant). Net electricity imports have varied between 5–20% of consumption.
+
+Nuclear power is an important part of Finland’s electricity production. At the beginning of 2008, Finland’s nuclear power capacity was 2,671 MW, producing about a quarter of the electricity used in the country.
+
+Finland is also relatively dependent on electricity imports, which can account for up to 15–20% of consumption. This dependence is considered a potential risk for energy security.

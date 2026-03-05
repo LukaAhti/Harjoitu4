@@ -1,0 +1,31 @@
+The Electrical Qualification S1 certificate authorizes a person to act as the responsible manager for electrical work and operation in all electrical installations except elevator work.
+
+To obtain the qualification, the applicant must meet the requirements of Section 66 of the Electrical Safety Act (1135/2016). The applicant must have a suitable higher education degree in technology, an engineering or technician degree in electrical power engineering, sufficient work experience in the construction of electrical installations, and a valid Electrical Safety Examination 1 certificate.
+
+Degree Requirements
+
+The content requirements for the degree are defined in the Government Decree on Electrical Work and Operational Work (1435/2016). The degree must include at least 45 ECTS credits of theoretical electrical engineering studies.
+
+These studies must include topics such as:
+- theoretical electrical engineering and electrical measurement technology
+- electrical safety regulations and standards
+- electrical work safety
+- electrical networks in buildings and their electrical drives
+- inspections related to electrical safety
+- electricity transmission and distribution networks
+- high‑voltage technology
+
+Work Experience Requirements
+
+After completing a relevant degree, the applicant must have at least two years of work experience related to the construction of electrical installations.
+
+At least one year of this experience must involve work with electrical installations above 1000 V AC or 1500 V DC. Additionally, at least one year must involve work related to building electrical systems, such as design, construction, inspection, operation, or installation supervision.
+
+The work experience must be gained in a company that has the legal authorization to perform electrical work according to the Electrical Safety Act.
+
+Required Attachments for Application
+
+Applicants must submit:
+- a degree certificate and transcript or a link to their information in the Studyinfo service
+- an employer‑signed work certificate describing tasks and responsibilities
+- proof of a valid Electrical Safety Examination certificate.
